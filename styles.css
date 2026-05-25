@@ -1,0 +1,89 @@
+.card {
+    background-color: skyblue; 
+    border: 3px solid blue;    
+    padding: 15px;             
+    border-radius: 8px;        
+    
+    max-width: 350px;          
+    width: 100%;               
+    margin: 25px auto; 
+}
+
+.btn-llamada {
+    transition: background-color 0.3s ease; 
+}
+
+.btn-llamada:hover {
+    background-color: darkblue; 
+    border-color: darkblue;
+}
+
+.enlace-final {
+    color: blue;
+    text-decoration: none; 
+    transition: all 0.3s ease;
+}
+
+.enlace-final:hover {
+    color: #ff0050; 
+    text-decoration: underline; 
+    font-weight: bold; 
+}
+
+.card-title {
+    transition: color 0.3s ease;
+}
+
+
+.card-title:hover {
+    color: blue; 
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); 
+}
+
+div.card {
+    background-image: url('background-image.jpg'); 
+    background-size: cover;             
+    background-position: center;         
+    background-repeat: no-repeat;        
+    border: 3px solid blue;    
+    padding: 15px;             
+    border-radius: 8px;        
+    max-width: 350px;          
+    width: 100%;               
+    margin: 25px auto; 
+}
+
+body {
+    
+    background-color:dodgerblue; 
+    
+}
+
+h1, h2, p {
+    color: #ffffff;
+}
+
+.card-body {
+    background-color: rgba(255, 255, 255, 0.85); 
+    margin: 10px;              
+    border-radius: 6px;         
+    padding: 15px;              
+}
+
+.card-title, .card-text {
+    color: #000000;
+}
+
+#contenedor-tarjetas {
+    max-width: 800px; 
+    width: 100%;       
+    margin: 0 auto;    
+}
